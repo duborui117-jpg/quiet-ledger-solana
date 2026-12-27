@@ -3,9 +3,9 @@
  *
  * Competition: Hourly SOL/USDC Paper Trading Challenge (Dec 27), make.fun bars-replay/v1.
  * Philosophy: In a short 72h forward window where buy-and-hold can lose sharply, cash is a
- * position. Open with tiny equal probes on k==0 so the >=8-trade guardrail is met with minimal
- * risk, cut losers and trailing breakdowns promptly on every bar, and concentrate into at most
- * two proven trend leaders on a patient 12-hour cadence.
+ * position. Open with tiny equal 2.5% probes on k==0 so the >=8-trade guardrail is met with
+ * minimal risk, cut losers and trailing breakdowns promptly on every bar, and concentrate into
+ * at most two proven trend leaders (score > 0.002) on a patient 12-hour cadence.
  *
  * Pure erasable TypeScript for Node 22+: deterministic, zero imports beyond vendor shim.
  */
